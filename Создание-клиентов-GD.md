@@ -1,4 +1,4 @@
-### Русский | [English](https://github.com/MegaSa1nt/GMDprivateServer/wiki/Create-GD-clients)
+### [Домой](https://github.com/MegaSa1nt/GMDprivateServer/wiki/Домашняя-страница) | Русский • [English](https://github.com/MegaSa1nt/GMDprivateServer/wiki/Create-GD-clients)
 
 ## Создание клиентов Geometry Dash
 
