@@ -15,4 +15,6 @@ This wiki will help you with setting up and handling your GDPS.
 > [!WARNING]
 > Wiki is unfinished.
 
-![pnasnug](https://pansangg.github.io/img/pansangg.gif)
+
+
+[![pansangg](https://pansangg.github.io/img/pansangg.gif)](https://pansangg.github.io)
