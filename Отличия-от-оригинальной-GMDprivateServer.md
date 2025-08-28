@@ -65,6 +65,8 @@ MegaSa1nt/GMDprivateServer имеет огромное количество ис
   - Вы можете указать прокси, через которое MegaSa1nt/GMDprivateServer будет отправлять запросы, в файле `config/proxy.php`
 - Выбор капчи
   - MegaSa1nt/GMDprivateServer поддерживает 3 капчи: hCaptcha, reCaptcha и Cloudflare Turnstile
+- Голосование за сложность уровня
+  - В MegaSa1nt/GMDprivateServer игроки имеют возможность проголосовать за сложность уровня
 - Различные дополнения к ядру
   - [Музыкальный Discord бот, который играет музыку с вашей приватки](https://github.com/MegaSa1nt/GDPS-MusicBot)
   - [Лаунчер для приватки с системой обновлений посредством патчей файлов](https://github.com/MegaSa1nt/GCS-Launcher)
