@@ -22,7 +22,7 @@ MegaSa1nt/GMDprivateServer предоставляет вам красивую п
 Cvolton/GMDprivateServer не поддерживает старые версии Geometry Dash полностью, MegaSa1nt/GMDprivateServer это делает.
 
 К примеру, MegaSa1nt/GMDprivateServer [позволяет использовать систему аккаунтов в 1.9](https://youtu.be/kfIREs8R5dE) без риска быть взломанным.<br>
-Так же в MegaSa1nt/GMDprivateServer реализованы все функции из старых версий: лайки в 1.0, еженедельный топ из 1.9, и так далее...
+Так же в MegaSa1nt/GMDprivateServer реализованы все функции из старых версий: аккаунты в 1.9, еженедельный топ из 1.9, функция Restore из эпохи до аккаунтов и так далее...
 
 На момент написания статьи, в Cvolton/GMDprivateServer не реализованы фичи из 2.207.<br>
 (*может это и моя вина... :trollface:*)
